@@ -118,6 +118,10 @@
     "reviewGenerosity": 0
   },
   "delta": null,
-  "llm": null,
+  "llm": {
+    "archetype": "A contemplative coder in creative hibernation, dreaming up architectures while leaving no trace on the repo.",
+    "evolution": null,
+    "headline": "SILENT HUNGER: CODE DREAMER IN SUSPENSE"
+  },
   "generatedAt": "2026-11-16T07:50:59.383Z"
 }
