@@ -118,6 +118,10 @@
     "reviewGenerosity": 0
   },
   "delta": null,
-  "llm": null,
+  "llm": {
+    "archetype": "A deliberate pause‑master who deliberately paused all code activity to recharge, perhaps sketching ideas on napkins rather than committing.",
+    "evolution": null,
+    "headline": "ZERO CODING, MAX REFLECTION"
+  },
   "generatedAt": "2026-11-23T08:52:08.431Z"
 }
