@@ -118,6 +118,10 @@
     "reviewGenerosity": 0
   },
   "delta": null,
-  "llm": null,
+  "llm": {
+    "archetype": "A quiet visionary, pausing to reflect before the next big project, with ideas brewing despite no commits this week.",
+    "evolution": null,
+    "headline": "SILENT CODE SLEEPER AWAITS"
+  },
   "generatedAt": "2026-11-30T09:43:54.216Z"
 }
