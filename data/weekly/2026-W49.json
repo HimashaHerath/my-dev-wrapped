@@ -118,6 +118,10 @@
     "reviewGenerosity": 0
   },
   "delta": null,
-  "llm": null,
+  "llm": {
+    "archetype": "A strategic sabbaticalist, stepping back from commits to brainstorm the next big architecture.",
+    "evolution": null,
+    "headline": "CODE HIBERNATION IN FULL SWING"
+  },
   "generatedAt": "2026-12-07T09:41:49.514Z"
 }
