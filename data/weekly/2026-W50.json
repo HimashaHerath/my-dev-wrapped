@@ -118,6 +118,10 @@
     "reviewGenerosity": 0
   },
   "delta": null,
-  "llm": null,
+  "llm": {
+    "archetype": "This week the developer entered a full digital sabbatical, swapping keyboards for sketchbooks and brainstorming future features on napkins. No commits or reviews were logged, but the mind was still architecting the next architecture.",
+    "evolution": null,
+    "headline": "CODE HIBERNATION REACHES NEW DEPTHS"
+  },
   "generatedAt": "2026-12-14T15:29:40.180Z"
 }
