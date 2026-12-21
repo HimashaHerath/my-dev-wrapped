@@ -131,6 +131,10 @@
     "reviewGenerosity": 0
   },
   "delta": null,
-  "llm": null,
+  "llm": {
+    "archetype": "A laser‑focused Swift coder who delivered a single, decisive commit to a personal repo. All effort concentrated, no distractions.",
+    "evolution": null,
+    "headline": "SWIFT SPRINT: ONE COMMIT, ZERO HESITATION"
+  },
   "generatedAt": "2026-12-21T07:04:47.786Z"
 }
